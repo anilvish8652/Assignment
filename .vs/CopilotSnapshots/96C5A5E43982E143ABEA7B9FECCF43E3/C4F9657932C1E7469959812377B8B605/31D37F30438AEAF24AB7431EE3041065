@@ -1,0 +1,76 @@
+﻿using Petr.Data;
+using Petr.Models;
+using Microsoft.IdentityModel.Tokens;
+using System.IdentityModel.Tokens.Jwt;
+using System.Security.Claims;
+using System.Text;
+
+namespace Petr.Services
+{
+    public class AuthService : IAuthService
+    {
+        private readonly IUserRepository _userRepo;
+        private readonly IConfiguration _config;
+        private readonly Microsoft.AspNetCore.Identity.IPasswordHasher<User> _passwordHasher;
+
+        public AuthService(IUserRepository userRepo, IConfiguration config, Microsoft.AspNetCore.Identity.IPasswordHasher<User> passwordHasher)
+        {
+            _userRepo = userRepo;
+            _config = config;
+            _passwordHasher = passwordHasher;
+        }
+
+        public async Task<(string accessToken, string refreshToken)> AuthenticateAsync(string username, string password)
+        {
+            var user = await _userRepo.GetByUsernameAsync(username);
+            if (user == null)
+                throw new Exception("Invalid credentials");
+
+            var verify = _passwordHasher.VerifyHashedPassword(user, user.PasswordHash, password);
+            if (verify == Microsoft.AspNetCore.Identity.PasswordVerificationResult.Failed)
+                throw new Exception("Invalid credentials");
+
+            var jwtSettings = _config.GetSection("JwtSettings");
+            var secret = jwtSettings.GetValue<string>("Secret") ?? "ReplaceThisWithASecureKey";
+            var key = new SymmetricSecurityKey(Encoding.ASCII.GetBytes(secret));
+            var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
+
+            var tokenHandler = new JwtSecurityTokenHandler();
+            var tokenDescriptor = new SecurityTokenDescriptor
+            {
+                Subject = new ClaimsIdentity(new[] { new Claim(ClaimTypes.Name, user.Username), new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()) }),
+                Expires = DateTime.UtcNow.AddMinutes(15),
+                SigningCredentials = creds
+            };
+
+            var token = tokenHandler.CreateToken(tokenDescriptor);
+            var accessToken = tokenHandler.WriteToken(token);
+            var refreshToken = Guid.NewGuid().ToString();
+
+            // TODO: persist refresh token in DB - omitted for brevity
+
+            return (accessToken, refreshToken);
+        }
+
+        public async Task<string> RefreshTokenAsync(string refreshToken)
+        {
+            // TODO: validate refresh token from DB
+            var jwtSettings = _config.GetSection("JwtSettings");
+            var secret = jwtSettings.GetValue<string>("Secret") ?? "ReplaceThisWithASecureKey";
+            var key = new SymmetricSecurityKey(Encoding.ASCII.GetBytes(secret));
+            var creds = new SigningCredentials(key, SecurityAlgorithms.HmacSha256);
+
+            var tokenHandler = new JwtSecurityTokenHandler();
+            var tokenDescriptor = new SecurityTokenDescriptor
+            {
+                Subject = new ClaimsIdentity(new[] { new Claim(ClaimTypes.Name, "refreshedUser") }),
+                Expires = DateTime.UtcNow.AddMinutes(15),
+                SigningCredentials = creds
+            };
+
+            var token = tokenHandler.CreateToken(tokenDescriptor);
+            var accessToken = tokenHandler.WriteToken(token);
+            return accessToken;
+        }
+    }
+}

@@ -1,0 +1,6 @@
+@Petr_HostAddress = http://localhost:5277
+
+GET {{Petr_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

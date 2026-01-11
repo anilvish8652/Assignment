@@ -1,0 +1,442 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\database\\init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\database\\init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\petr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\petr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\data\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\data\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\data\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\data\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\data\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\data\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\data\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.authcontroller.en.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.authcontroller.en.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.authcontroller.hi.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.authcontroller.hi.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.authcontroller.mr.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.authcontroller.mr.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.userscontroller.en.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.userscontroller.en.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.userscontroller.hi.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.userscontroller.hi.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\resources\\controllers.userscontroller.mr.resx||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\resources\\controllers.userscontroller.mr.resx||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\database\\init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\database\\init.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\tests\\petr.tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\tests\\petr.tests.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|c:\\users\\wyh-thane-it-g1-014\\desktop\\projects\\hdfc_client\\petr\\petr\\tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3E139D94-D1C4-4A77-9F09-BA820462FDF2}|Petr\\Petr.csproj|solutionrelative:petr\\tests\\authservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Tests\\AuthServiceTests.cs",
+              "RelativeDocumentMoniker": "Petr\\Tests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Tests\\AuthServiceTests.cs",
+              "RelativeToolTip": "Petr\\Tests\\AuthServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T09:08:03.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Petr.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Tests\\Petr.Tests.csproj",
+              "RelativeDocumentMoniker": "Petr\\Tests\\Petr.Tests.csproj",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Tests\\Petr.Tests.csproj",
+              "RelativeToolTip": "Petr\\Tests\\Petr.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-10T09:07:55.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "init.sql ",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Database\\init.sql",
+              "RelativeDocumentMoniker": "Petr\\Database\\init.sql",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Database\\init.sql",
+              "RelativeToolTip": "Petr\\Database\\init.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-01-10T09:07:30.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Controllers.UsersController.mr.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.mr.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.UsersController.mr.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.mr.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.UsersController.mr.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:44.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Controllers.UsersController.hi.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.hi.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.UsersController.hi.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.hi.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.UsersController.hi.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:39.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Controllers.UsersController.en.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.en.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.UsersController.en.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.UsersController.en.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.UsersController.en.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:33.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Controllers.AuthController.mr.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.mr.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.AuthController.mr.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.mr.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.AuthController.mr.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:29.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Controllers.AuthController.hi.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.hi.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.AuthController.hi.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.hi.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.AuthController.hi.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:23.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Controllers.AuthController.en.resx",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.en.resx",
+              "RelativeDocumentMoniker": "Petr\\Resources\\Controllers.AuthController.en.resx",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Resources\\Controllers.AuthController.en.resx",
+              "RelativeToolTip": "Petr\\Resources\\Controllers.AuthController.en.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-10T08:37:15.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Petr\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Petr\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:37:11.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Petr\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Petr\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:59.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Petr\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Petr\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAABBwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:45.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Petr\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Services\\AuthService.cs",
+              "RelativeToolTip": "Petr\\Services\\AuthService.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAEBVwIEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:34.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Petr\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Petr\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABQwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:21.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "Petr\\Data\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\RoleRepository.cs",
+              "RelativeToolTip": "Petr\\Data\\RoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:17.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Petr\\Data\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\UserRepository.cs",
+              "RelativeToolTip": "Petr\\Data\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:36:03.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "Petr\\Data\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\IRoleRepository.cs",
+              "RelativeToolTip": "Petr\\Data\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:46.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Petr\\Data\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Data\\IUserRepository.cs",
+              "RelativeToolTip": "Petr\\Data\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:42.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Petr\\Models\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "Petr\\Models\\RefreshToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:39.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Petr\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\Role.cs",
+              "RelativeToolTip": "Petr\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:35.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Petr\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Models\\User.cs",
+              "RelativeToolTip": "Petr\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:31.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Program.cs",
+              "RelativeDocumentMoniker": "Petr\\Program.cs",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Program.cs",
+              "RelativeToolTip": "Petr\\Program.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAEBVwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:23.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Petr",
+              "DocumentMoniker": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Petr.csproj",
+              "RelativeDocumentMoniker": "Petr\\Petr.csproj",
+              "ToolTip": "C:\\Users\\WYH-THANE-IT-G1-014\\Desktop\\Projects\\HDFC_Client\\Petr\\Petr\\Petr.csproj",
+              "RelativeToolTip": "Petr\\Petr.csproj",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-10T08:35:03.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
